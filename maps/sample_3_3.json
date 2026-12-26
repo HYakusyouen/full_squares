@@ -1,0 +1,253 @@
+{
+  "cols": 3,
+  "rows": 3,
+  "cell": 221,
+  "grid_color": [
+    0,
+    255,
+    0
+  ],
+  "grid_kazu": 3,
+  "grid_width": 2,
+  "cell_color": [
+    80,
+    80,
+    80
+  ],
+  "board": [
+    [
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      }
+    ]
+  ],
+  "pieces": [
+    {
+      "image_name": "no_3.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "WHITE.PNG",
+      "x": 2,
+      "y": 0
+    },
+    {
+      "image_name": "red_2.png",
+      "folder": "player2",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "RED.PNG",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "image_name": "yellow_2.png",
+      "folder": "player2",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "YELLOW.PNG",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "image_name": "blure_2.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "BLUE.PNG",
+      "x": 0,
+      "y": 2
+    }
+  ],
+  "answer_tiles": [
+    [
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "black.png",
+        "folder": "cells1"
+      }
+    ]
+  ],
+  "answer_pieces": [
+    [
+      {
+        "folder": "color1",
+        "image_name": "WHITE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "WHITE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "WHITE.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "color1",
+        "image_name": "BLUE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "YELLOW.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "RED.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "color1",
+        "image_name": "BLUE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "YELLOW.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "RED.png",
+        "message_1": ""
+      }
+    ]
+  ],
+  "answer_board": [
+    [
+      {
+        "folder": "color1",
+        "image_name": "WHITE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "WHITE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "WHITE.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "color1",
+        "image_name": "BLUE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "YELLOW.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "RED.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "color1",
+        "image_name": "BLUE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "YELLOW.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "RED.png",
+        "message_1": ""
+      }
+    ]
+  ]
+}

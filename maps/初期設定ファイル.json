@@ -1,0 +1,334 @@
+{
+  "cols": 6,
+  "rows": 6,
+  "cell": 101,
+  "grid_color": [
+    0,
+    0,
+    0
+  ],
+  "grid_kazu": 3,
+  "grid_width": 2,
+  "cell_color": [
+    80,
+    80,
+    80
+  ],
+  "board": [
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ]
+  ],
+  "pieces": [],
+  "answer_board": [
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ],
+    [
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      },
+      {
+        "image_name": "darkgray.png",
+        "folder": "cells1"
+      }
+    ]
+  ]
+}

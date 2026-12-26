@@ -1,0 +1,243 @@
+{
+  "cols": 4,
+  "rows": 4,
+  "cell": 181,
+  "grid_color": [
+    0,
+    0,
+    0
+  ],
+  "grid_kazu": 3,
+  "grid_width": 2,
+  "cell_color": [
+    80,
+    80,
+    80
+  ],
+  "board": [
+    [
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      }
+    ],
+    [
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      }
+    ],
+    [
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      }
+    ],
+    [
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      },
+      {
+        "image_name": "MIZU.png",
+        "folder": "cells2"
+      }
+    ]
+  ],
+  "pieces": [
+    {
+      "image_name": "blure_4.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "BLUE.PNG",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "image_name": "no_2.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "WHITE.PNG",
+      "x": 0,
+      "y": 2
+    },
+    {
+      "image_name": "gray_2.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "GRAY.PNG",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "image_name": "yellow_3.png",
+      "folder": "player2",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "YELLOW.PNG",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "image_name": "red_3.png",
+      "folder": "player2",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "RED.PNG",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "image_name": "ORANGE_2.png",
+      "folder": "player1",
+      "team": "ally",
+      "moves": [],
+      "flag": false,
+      "keyword": "ORANGE.PNG",
+      "x": 2,
+      "y": 0
+    }
+  ],
+  "answer_board": [
+    [
+      {
+        "folder": "color1",
+        "image_name": "BLUE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "BLUE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "ORANGE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "ORANGE.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "color1",
+        "image_name": "BLUE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "BLUE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "YELLOW.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "RED.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "color1",
+        "image_name": "WHITE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "GRAY.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "YELLOW.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "RED.png",
+        "message_1": ""
+      }
+    ],
+    [
+      {
+        "folder": "color1",
+        "image_name": "WHITE.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "GRAY.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "YELLOW.png",
+        "message_1": ""
+      },
+      {
+        "folder": "color1",
+        "image_name": "RED.png",
+        "message_1": ""
+      }
+    ]
+  ]
+}
